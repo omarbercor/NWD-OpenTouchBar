@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "vscode",
+  "name": "VS Code",
+  "target_exe": "Code.exe",
+  "target_exes": ["Code.exe"],
+  "grid": { "rows": 2, "cols": 4, "gap_px": 12 },
+  "inherit_global_sidebar": true,
+  "sidebar": null,
+  "idle_mode": { "renderer": "braun_clock", "after_seconds": 300 },
+  "theme": {
+    "background_mode": "desktop_wallpaper",
+    "background_color": "#111214",
+    "background_asset": "desktop_wallpaper.jpg",
+    "background_hash": null,
+    "overlay_opacity": 0.55,
+    "accent_color": "#007ACC",
+    "corner_shape": "squircle",
+    "font_style": "monospace"
+  },
+  "items": [
+    {
+      "id": "btn_quick_open", "page": 0, "row": 0, "col": 0, "type": "button", "label": "QUICK OPEN",
+      "icon": { "name": "search", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "P"] }
+    },
+    {
+      "id": "btn_commands", "page": 0, "row": 0, "col": 1, "type": "button", "label": "COMMANDS",
+      "icon": { "name": "sliders", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "Shift", "P"] }
+    },
+    {
+      "id": "btn_terminal", "page": 0, "row": 0, "col": 2, "type": "button", "label": "TERMINAL",
+      "icon": { "name": "terminal", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "`"] }
+    },
+    {
+      "id": "btn_format", "page": 0, "row": 0, "col": 3, "type": "button", "label": "FORMAT",
+      "icon": { "name": "sparkle", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Shift", "Alt", "F"] }
+    },
+    {
+      "id": "btn_comment", "page": 0, "row": 1, "col": 0, "type": "button", "label": "COMMENT",
+      "icon": { "name": "code", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "/"] }
+    },
+    {
+      "id": "btn_save_all", "page": 0, "row": 1, "col": 1, "type": "button", "label": "SAVE ALL",
+      "icon": { "name": "save", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "S"] }
+    },
+    { "id": "btn_mute_mic", "page": 0, "row": 1, "col": 2, "type": "button", "preset": "win_mute_mic" },
+    { "id": "btn_play_pause", "page": 0, "row": 1, "col": 3, "type": "button", "preset": "win_play_pause" }
+  ]
+}

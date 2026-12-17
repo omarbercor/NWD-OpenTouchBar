@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "id": "default",
+  "name": "Windows Controls",
+  "target_exe": null,
+  "target_exes": [],
+  "grid": {
+    "rows": 2,
+    "cols": 4,
+    "gap_px": 12
+  },
+  "inherit_global_sidebar": true,
+  "sidebar": {
+    "visible": true,
+    "items": [
+      {
+        "id": "btn_side_mute_mic",
+        "page": 0,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "button",
+        "label": "MUTE MIC",
+        "icon": {
+          "name": "mic",
+          "active_name": "mic_off",
+          "asset": null,
+          "show_label": false
+        },
+        "icon_hash": null,
+        "action": {
+          "kind": "audio",
+          "target": "mic",
+          "target_exe": null,
+          "operation": "toggle_mute"
+        },
+        "feedback": null,
+        "metrics": [],
+        "control": null,
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "btn_side_mute_audio",
+        "page": 0,
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "button",
+        "label": "MUTE AUDIO",
+        "icon": {
+          "name": "volume",
+          "active_name": "volume_off",
+          "asset": null,
+          "show_label": false
+        },
+        "icon_hash": null,
+        "action": {
+          "kind": "audio",
+          "target": "master",
+          "target_exe": null,
+          "operation": "toggle_mute"
+        },
+        "feedback": null,
+        "metrics": [],
+        "control": null,
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "slider_side_vol",
+        "page": 0,
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "slider",
+        "label": "VOL",
+        "icon": null,
+        "icon_hash": null,
+        "action": null,
+        "feedback": null,
+        "metrics": [],
+        "control": "master_volume",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "id": "btn_side_lock",
+        "page": 0,
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "button",
+        "label": "LOCK PC",
+        "icon": {
+          "name": "lock",
+          "active_name": null,
+          "asset": null,
+          "show_label": false
+        },
+        "icon_hash": null,
+        "action": {
+          "kind": "system",
+          "operation": "lock_workstation",
+          "page": null
+        },
+        "feedback": null,
+        "metrics": [],
+        "control": null,
+        "min": null,
+        "max": null
+      }
+    ]
+  },
+  "idle_mode": {
+    "renderer": "braun_clock",
+    "after_seconds": 300
+  },
+  "theme": {
+    "background_mode": "desktop_wallpaper",
+    "background_color": "#111214",
+    "background_asset": "desktop_wallpaper.jpg",
+    "background_hash": null,
+    "overlay_opacity": 0.55,
+    "accent_color": "#FF5A1F",
+    "corner_shape": "squircle",
+    "font_style": "monospace"
+  },
+  "items": [
+    {
+      "id": "btn_play_pause",
+      "page": 0,
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "PLAY / PAUSE",
+      "icon": {
+        "name": "play",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "media",
+        "operation": "play_pause"
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_audio_output",
+      "page": 0,
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "AUDIO OUT",
+      "icon": {
+        "name": "audio_switch",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "audio_output",
+        "operation": "cycle",
+        "devices": [],
+        "device": null
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_snip",
+      "page": 0,
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "SNIP",
+      "icon": {
+        "name": "screenshot",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "power",
+        "operation": "lock"
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_explorer",
+      "page": 0,
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "EXPLORER",
+      "icon": {
+        "name": "folder",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "explorer",
+        "path": "desktop"
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_steam",
+      "page": 0,
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "STEAM",
+      "icon": {
+        "name": "gamepad",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "launch_app",
+        "target": "C:\\Program Files (x86)\\Steam\\steam.exe",
+        "args": [],
+        "focus_if_running": true
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_task_view",
+      "page": 0,
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "TASK MGR",
+      "icon": {
+        "name": "activity",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "system",
+        "operation": "task_manager",
+        "page": null
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_task_mgr",
+      "page": 0,
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "CLIPBOARD",
+      "icon": {
+        "name": "clipboard",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "system",
+        "operation": "clipboard_history",
+        "page": null
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_settings",
+      "page": 0,
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "SETTINGS",
+      "icon": {
+        "name": "settings",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "system",
+        "operation": "open_settings",
+        "page": null
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_1_0_0_h8bi",
+      "page": 1,
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "NEW ACTION",
+      "icon": {
+        "name": "users",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Ctrl",
+          "0"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    }
+  ]
+}

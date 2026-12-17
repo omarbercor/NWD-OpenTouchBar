@@ -1,0 +1,461 @@
+{
+  "schema_version": 1,
+  "id": "aoe4",
+  "name": "Age of Empires IV",
+  "target_exe": "RelicCardinal.exe",
+  "target_exes": [],
+  "grid": {
+    "rows": 2,
+    "cols": 4,
+    "gap_px": 12
+  },
+  "inherit_global_sidebar": false,
+  "sidebar": {
+    "visible": true,
+    "items": [
+      {
+        "id": "btn_side_lock",
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "button",
+        "label": "LOCK PC",
+        "icon": {
+          "name": "lock",
+          "active_name": null,
+          "asset": null,
+          "show_label": false
+        },
+        "icon_hash": null,
+        "action": {
+          "kind": "system",
+          "operation": "lock_workstation",
+          "page": null
+        },
+        "feedback": null,
+        "metrics": [],
+        "control": null,
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "btn_side_mute_mic",
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "button",
+        "label": "MUTE MIC",
+        "icon": {
+          "name": "mic",
+          "active_name": "mic_off",
+          "asset": null,
+          "show_label": false
+        },
+        "icon_hash": null,
+        "action": {
+          "kind": "audio",
+          "target": "mic",
+          "target_exe": null,
+          "operation": "toggle_mute"
+        },
+        "feedback": null,
+        "metrics": [],
+        "control": null,
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "btn_side_mute_audio",
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "button",
+        "label": "MUTE AUDIO",
+        "icon": {
+          "name": "volume",
+          "active_name": "volume_off",
+          "asset": null,
+          "show_label": false
+        },
+        "icon_hash": null,
+        "action": {
+          "kind": "audio",
+          "target": "master",
+          "target_exe": null,
+          "operation": "toggle_mute"
+        },
+        "feedback": null,
+        "metrics": [],
+        "control": null,
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "slider_side_vol",
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "slider",
+        "label": "VOLu",
+        "icon": null,
+        "icon_hash": null,
+        "action": null,
+        "feedback": null,
+        "metrics": [],
+        "control": "master_volume",
+        "min": 0,
+        "max": 100
+      }
+    ]
+  },
+  "idle_mode": {
+    "renderer": "braun_clock",
+    "after_seconds": 300
+  },
+  "theme": {
+    "background_mode": "image",
+    "background_color": "#111214",
+    "background_asset": "ageiv_screen_2.png",
+    "background_hash": null,
+    "overlay_opacity": 0.45,
+    "accent_color": "#D4AF37",
+    "corner_shape": "squircle",
+    "font_style": "monospace"
+  },
+  "items": [
+    {
+      "id": "btn_tc_villager",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "TC + ALDEANO",
+      "icon": {
+        "name": "castle",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "macro",
+        "steps": [
+          {
+            "key": "H",
+            "event": "tap",
+            "delay_ms": 45
+          },
+          {
+            "key": "Q",
+            "event": "tap",
+            "delay_ms": 0
+          }
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_capital_3vil",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "CAPITAL ×3",
+      "icon": {
+        "name": "crown",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "macro",
+        "steps": [
+          {
+            "key": "Ctrl",
+            "event": "down",
+            "delay_ms": 20
+          },
+          {
+            "key": "H",
+            "event": "tap",
+            "delay_ms": 15
+          },
+          {
+            "key": "Ctrl",
+            "event": "up",
+            "delay_ms": 45
+          },
+          {
+            "key": "Q",
+            "event": "tap",
+            "delay_ms": 35
+          },
+          {
+            "key": "Q",
+            "event": "tap",
+            "delay_ms": 35
+          },
+          {
+            "key": "Q",
+            "event": "tap",
+            "delay_ms": 0
+          }
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_all_idle_villagers",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "IDLE ALDEANOS",
+      "icon": {
+        "name": "bell",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "macro",
+        "steps": [
+          {
+            "key": "Ctrl",
+            "event": "down",
+            "delay_ms": 20
+          },
+          {
+            "key": ".",
+            "event": "tap",
+            "delay_ms": 15
+          },
+          {
+            "key": "Ctrl",
+            "event": "up",
+            "delay_ms": 0
+          }
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_all_military_units",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "TODO EJÉRCITO",
+      "icon": {
+        "name": "swords",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "macro",
+        "steps": [
+          {
+            "key": "Ctrl",
+            "event": "down",
+            "delay_ms": 15
+          },
+          {
+            "key": "Shift",
+            "event": "down",
+            "delay_ms": 20
+          },
+          {
+            "key": "C",
+            "event": "tap",
+            "delay_ms": 15
+          },
+          {
+            "key": "Shift",
+            "event": "up",
+            "delay_ms": 15
+          },
+          {
+            "key": "Ctrl",
+            "event": "up",
+            "delay_ms": 0
+          }
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_idle_military",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "IDLE MILITAR",
+      "icon": {
+        "name": "shield",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "macro",
+        "steps": [
+          {
+            "key": "Ctrl",
+            "event": "down",
+            "delay_ms": 20
+          },
+          {
+            "key": ",",
+            "event": "tap",
+            "delay_ms": 15
+          },
+          {
+            "key": "Ctrl",
+            "event": "up",
+            "delay_ms": 0
+          }
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_assign_group_0",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "ASIGNAR G0",
+      "icon": {
+        "name": "users",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "macro",
+        "steps": [
+          {
+            "key": "Ctrl",
+            "event": "down",
+            "delay_ms": 20
+          },
+          {
+            "key": "0",
+            "event": "tap",
+            "delay_ms": 15
+          },
+          {
+            "key": "Ctrl",
+            "event": "up",
+            "delay_ms": 0
+          }
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_focus_group_0",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "IR A GRUPO 0",
+      "icon": {
+        "name": "crosshair",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "macro",
+        "steps": [
+          {
+            "key": "0",
+            "event": "tap",
+            "delay_ms": 50
+          },
+          {
+            "key": "0",
+            "event": "tap",
+            "delay_ms": 0
+          }
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_0_3_hmh9",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "NEW ACTION",
+      "icon": {
+        "name": "sparkle",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Ctrl",
+          "0"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    }
+  ]
+}

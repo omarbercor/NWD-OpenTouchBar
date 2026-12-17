@@ -1,0 +1,28 @@
+# Rust
+/target/
+/dist/
+**/*.rs.bk
+
+# Node / Web Studio
+web-studio/node_modules/
+web-studio/dist/
+
+# Android / Gradle
+android-client/.gradle/
+android-client/**/build/
+android-client/local.properties
+*.keystore
+*.jks
+
+# Logs, environment & OS artifacts
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+
+# Local runtime & scratch
+.agent/
+.assets_temporal/
+config.json

@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "id": "browser",
+  "name": "Web Browser",
+  "target_exe": "chrome.exe",
+  "target_exes": [
+    "chrome.exe",
+    "msedge.exe",
+    "firefox.exe",
+    "brave.exe",
+    "opera.exe",
+    "opera_gx.exe",
+    "vivaldi.exe",
+    "arc.exe"
+  ],
+  "grid": {
+    "rows": 2,
+    "cols": 4,
+    "gap_px": 12
+  },
+  "inherit_global_sidebar": true,
+  "sidebar": {
+    "visible": true,
+    "items": [
+      {
+        "id": "btn_side_mute_mic",
+        "page": 0,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "button",
+        "label": "MUTE MIC",
+        "icon": {
+          "name": "mic",
+          "active_name": "mic_off",
+          "asset": null,
+          "show_label": false
+        },
+        "icon_hash": null,
+        "action": {
+          "kind": "audio",
+          "target": "mic",
+          "target_exe": null,
+          "operation": "toggle_mute"
+        },
+        "feedback": null,
+        "metrics": [],
+        "control": null,
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "btn_side_mute_audio",
+        "page": 0,
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "button",
+        "label": "MUTE AUDIO",
+        "icon": {
+          "name": "volume",
+          "active_name": "volume_off",
+          "asset": null,
+          "show_label": false
+        },
+        "icon_hash": null,
+        "action": {
+          "kind": "audio",
+          "target": "master",
+          "target_exe": null,
+          "operation": "toggle_mute"
+        },
+        "feedback": null,
+        "metrics": [],
+        "control": null,
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "slider_side_vol",
+        "page": 0,
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "slider",
+        "label": "VOL",
+        "icon": null,
+        "icon_hash": null,
+        "action": null,
+        "feedback": null,
+        "metrics": [],
+        "control": "master_volume",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "id": "btn_side_lock",
+        "page": 0,
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "type": "button",
+        "label": "LOCK PC",
+        "icon": {
+          "name": "lock",
+          "active_name": null,
+          "asset": null,
+          "show_label": false
+        },
+        "icon_hash": null,
+        "action": {
+          "kind": "system",
+          "operation": "lock_workstation",
+          "page": null
+        },
+        "feedback": null,
+        "metrics": [],
+        "control": null,
+        "min": null,
+        "max": null
+      }
+    ]
+  },
+  "idle_mode": {
+    "renderer": "braun_clock",
+    "after_seconds": 300
+  },
+  "theme": {
+    "background_mode": "desktop_wallpaper",
+    "background_color": "#111214",
+    "background_asset": "ageiv_screen_2.png",
+    "background_hash": null,
+    "overlay_opacity": 0.55,
+    "accent_color": "#38BDF8",
+    "corner_shape": "squircle",
+    "font_style": "sans"
+  },
+  "items": [
+    {
+      "id": "btn_back",
+      "page": 0,
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "BACK",
+      "icon": {
+        "name": "arrow_left",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Alt",
+          "Left"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_forward",
+      "page": 0,
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "FORWARD",
+      "icon": {
+        "name": "arrow_right",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Alt",
+          "Right"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_reload",
+      "page": 0,
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "RELOAD",
+      "icon": {
+        "name": "refresh",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Ctrl",
+          "R"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_new_tab",
+      "page": 0,
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "NEW TAB",
+      "icon": {
+        "name": "plus",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Ctrl",
+          "T"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_prev_tab",
+      "page": 0,
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "PREV TAB",
+      "icon": {
+        "name": "tab_prev",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Ctrl",
+          "Shift",
+          "Tab"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_next_tab",
+      "page": 0,
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "NEXT TAB",
+      "icon": {
+        "name": "tab_next",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Ctrl",
+          "Tab"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_reopen_tab",
+      "page": 0,
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "REOPEN TAB",
+      "icon": {
+        "name": "undo",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Ctrl",
+          "Shift",
+          "T"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_close_tab",
+      "page": 0,
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "CLOSE TAB",
+      "icon": {
+        "name": "close",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Ctrl",
+          "W"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "btn_1_0_0_ilk5",
+      "page": 1,
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "NEW ACTION",
+      "icon": {
+        "name": "bell",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "0",
+          "Shift",
+          "Tab"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    }
+  ]
+}

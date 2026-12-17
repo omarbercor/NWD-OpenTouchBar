@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "aoe4",
+  "name": "Age of Empires IV",
+  "target_exe": "RelicCardinal.exe",
+  "target_exes": ["RelicCardinal.exe"],
+  "grid": { "rows": 2, "cols": 4, "gap_px": 12 },
+  "inherit_global_sidebar": true,
+  "sidebar": null,
+  "idle_mode": { "renderer": "braun_clock", "after_seconds": 300 },
+  "theme": {
+    "background_mode": "desktop_wallpaper",
+    "background_color": "#111214",
+    "background_asset": "desktop_wallpaper.jpg",
+    "background_hash": null,
+    "overlay_opacity": 0.55,
+    "accent_color": "#D4AF37",
+    "corner_shape": "squircle",
+    "font_style": "monospace"
+  },
+  "items": [
+    {
+      "id": "btn_tc_villager", "page": 0, "row": 0, "col": 0, "type": "button", "label": "TC + ALDEANO",
+      "icon": { "name": "castle", "show_label": true },
+      "action": { "kind": "macro", "steps": [{ "key": "H", "event": "tap", "delay_ms": 45 }, { "key": "Q", "event": "tap", "delay_ms": 0 }] }
+    },
+    {
+      "id": "btn_capital_3vil", "page": 0, "row": 0, "col": 1, "type": "button", "label": "CAPITAL x3",
+      "icon": { "name": "crown", "show_label": true },
+      "action": {
+        "kind": "macro",
+        "steps": [
+          { "key": "Ctrl", "event": "down", "delay_ms": 20 },
+          { "key": "H", "event": "tap", "delay_ms": 15 },
+          { "key": "Ctrl", "event": "up", "delay_ms": 45 },
+          { "key": "Q", "event": "tap", "delay_ms": 35 },
+          { "key": "Q", "event": "tap", "delay_ms": 35 },
+          { "key": "Q", "event": "tap", "delay_ms": 0 }
+        ]
+      }
+    },
+    {
+      "id": "btn_all_idle_villagers", "page": 0, "row": 0, "col": 2, "type": "button", "label": "IDLE ALDEANOS",
+      "icon": { "name": "bell", "show_label": true },
+      "action": {
+        "kind": "macro",
+        "steps": [
+          { "key": "Ctrl", "event": "down", "delay_ms": 20 },
+          { "key": ".", "event": "tap", "delay_ms": 15 },
+          { "key": "Ctrl", "event": "up", "delay_ms": 0 }
+        ]
+      }
+    },
+    {
+      "id": "btn_audio_out", "page": 0, "row": 0, "col": 3, "type": "button", "preset": "win_audio_output"
+    },
+    {
+      "id": "btn_all_military_units", "page": 0, "row": 1, "col": 0, "type": "button", "label": "EJÉRCITO",
+      "icon": { "name": "swords", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "Shift", "C"] }
+    },
+    {
+      "id": "btn_idle_military", "page": 0, "row": 1, "col": 1, "type": "button", "label": "IDLE MILITAR",
+      "icon": { "name": "shield", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", ","] }
+    },
+    {
+      "id": "btn_assign_group_0", "page": 0, "row": 1, "col": 2, "type": "button", "label": "ASIGNAR G0",
+      "icon": { "name": "users", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "0"] }
+    },
+    {
+      "id": "btn_focus_group_0", "page": 0, "row": 1, "col": 3, "type": "button", "label": "IR A GRUPO 0",
+      "icon": { "name": "crosshair", "show_label": true },
+      "action": { "kind": "macro", "steps": [{ "key": "0", "event": "tap", "delay_ms": 50 }, { "key": "0", "event": "tap", "delay_ms": 0 }] }
+    }
+  ]
+}

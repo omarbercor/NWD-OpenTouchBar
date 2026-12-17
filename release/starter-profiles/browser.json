@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "browser",
+  "name": "Web Browser",
+  "target_exe": "chrome.exe",
+  "target_exes": [
+    "chrome.exe",
+    "msedge.exe",
+    "firefox.exe",
+    "brave.exe",
+    "opera.exe",
+    "opera_gx.exe",
+    "vivaldi.exe",
+    "arc.exe"
+  ],
+  "grid": {
+    "rows": 2,
+    "cols": 4,
+    "gap_px": 12
+  },
+  "inherit_global_sidebar": true,
+  "sidebar": null,
+  "idle_mode": {
+    "renderer": "braun_clock",
+    "after_seconds": 300
+  },
+  "theme": {
+    "background_mode": "desktop_wallpaper",
+    "background_color": "#111214",
+    "background_asset": "desktop_wallpaper.jpg",
+    "background_hash": null,
+    "overlay_opacity": 0.55,
+    "accent_color": "#38BDF8",
+    "corner_shape": "squircle",
+    "font_style": "monospace"
+  },
+  "items": [
+    {
+      "id": "btn_back", "page": 0, "row": 0, "col": 0, "type": "button", "label": "BACK",
+      "icon": { "name": "arrow_left", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Alt", "Left"] }
+    },
+    {
+      "id": "btn_forward", "page": 0, "row": 0, "col": 1, "type": "button", "label": "FORWARD",
+      "icon": { "name": "arrow_right", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Alt", "Right"] }
+    },
+    {
+      "id": "btn_reload", "page": 0, "row": 0, "col": 2, "type": "button", "label": "RELOAD",
+      "icon": { "name": "refresh", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "R"] }
+    },
+    {
+      "id": "btn_new_tab", "page": 0, "row": 0, "col": 3, "type": "button", "label": "NEW TAB",
+      "icon": { "name": "plus", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "T"] }
+    },
+    {
+      "id": "btn_prev_tab", "page": 0, "row": 1, "col": 0, "type": "button", "label": "PREV TAB",
+      "icon": { "name": "tab_prev", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "Shift", "Tab"] }
+    },
+    {
+      "id": "btn_next_tab", "page": 0, "row": 1, "col": 1, "type": "button", "label": "NEXT TAB",
+      "icon": { "name": "tab_next", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "Tab"] }
+    },
+    {
+      "id": "btn_reopen_tab", "page": 0, "row": 1, "col": 2, "type": "button", "label": "REOPEN TAB",
+      "icon": { "name": "undo", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "Shift", "T"] }
+    },
+    {
+      "id": "btn_close_tab", "page": 0, "row": 1, "col": 3, "type": "button", "label": "CLOSE TAB",
+      "icon": { "name": "close", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "W"] }
+    }
+  ]
+}

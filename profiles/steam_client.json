@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "id": "steam_client",
+  "name": "Steam & Gaming",
+  "target_exe": "steam.exe",
+  "target_exes": [
+    "steam.exe",
+    "steamwebhelper.exe"
+  ],
+  "grid": {
+    "rows": 2,
+    "cols": 4,
+    "gap_px": 12
+  },
+  "inherit_global_sidebar": true,
+  "sidebar": null,
+  "idle_mode": {
+    "renderer": "braun_clock",
+    "after_seconds": 300
+  },
+  "theme": {
+    "background_mode": "solid",
+    "background_color": "#171A21",
+    "background_asset": null,
+    "background_hash": null,
+    "overlay_opacity": 0.55,
+    "accent_color": "#66C0F4",
+    "corner_shape": "squircle",
+    "font_style": "monospace"
+  },
+  "items": [
+    {
+      "id": "p0_r0_c0_taskmgr",
+      "preset": "win_task_manager",
+      "page": 0,
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "TASK MGR",
+      "icon": {
+        "name": "activity",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "system",
+        "operation": "task_manager",
+        "page": null
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p0_r0_c1_audioswitch",
+      "preset": "win_audio_output",
+      "page": 0,
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "AUDIO OUT",
+      "icon": {
+        "name": "audio_switch",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "audio_output",
+        "operation": "cycle",
+        "devices": [],
+        "device": null
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p0_r0_c2_overlay",
+      "page": 0,
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "OVERLAY",
+      "icon": {
+        "name": "gamepad",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Shift",
+          "Tab"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p0_r0_c3_screenshot",
+      "page": 0,
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "CAPTURA F12",
+      "icon": {
+        "name": "screenshot",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "F12"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p0_r1_c0_clip",
+      "page": 0,
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "GUARDAR CLIP",
+      "icon": {
+        "name": "video",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "shortcut",
+        "keys": [
+          "Ctrl",
+          "F11"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p0_r1_c1_mutemic",
+      "preset": "win_mute_mic",
+      "page": 0,
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "MUTE MIC",
+      "icon": {
+        "name": "mic",
+        "active_name": "mic_off",
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "audio",
+        "target": "mic",
+        "target_exe": null,
+        "operation": "toggle_mute"
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p0_r1_c2_discordmute",
+      "page": 0,
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "DISCORD MUTE",
+      "icon": {
+        "name": "volume_off",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "targeted_shortcut",
+        "target_exe": "Discord.exe",
+        "keys": [
+          "Ctrl",
+          "Shift",
+          "M"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p0_r1_c3_playpause",
+      "preset": "win_play_pause",
+      "page": 0,
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "PLAY / PAUSE",
+      "icon": {
+        "name": "play_pause",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "media",
+        "operation": "play_pause"
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p1_r0_c0_bigpicture",
+      "page": 1,
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "BIG PICTURE",
+      "icon": {
+        "name": "tv",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "targeted_shortcut",
+        "target_exe": "steam.exe",
+        "keys": [
+          "Alt",
+          "Enter"
+        ]
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p1_r0_c1_soundsettings",
+      "page": 1,
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "SONIDO WIN",
+      "icon": {
+        "name": "speaker",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "system",
+        "operation": "open_settings",
+        "page": "sound"
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p1_r0_c2_bluetooth",
+      "preset": "win_bluetooth",
+      "page": 1,
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "BLUETOOTH",
+      "icon": {
+        "name": "bluetooth",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "radio",
+        "target": "bluetooth",
+        "operation": "toggle"
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p1_r1_c0_display",
+      "preset": "win_display_project",
+      "page": 1,
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "PROJECT",
+      "icon": {
+        "name": "project",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "display",
+        "mode": "cycle"
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p1_r1_c1_pictures",
+      "page": 1,
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "IMÁGENES",
+      "icon": {
+        "name": "folder",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "explorer",
+        "path": "pictures"
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    },
+    {
+      "id": "p1_r1_c2_snip",
+      "preset": "win_snip",
+      "page": 1,
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "SNIP",
+      "icon": {
+        "name": "screenshot",
+        "active_name": null,
+        "asset": null,
+        "show_label": true
+      },
+      "icon_hash": null,
+      "action": {
+        "kind": "system",
+        "operation": "snip",
+        "page": null
+      },
+      "feedback": null,
+      "metrics": [],
+      "control": null,
+      "min": null,
+      "max": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "default",
+  "name": "Windows Controls",
+  "target_exe": null,
+  "target_exes": [],
+  "grid": {
+    "rows": 2,
+    "cols": 4,
+    "gap_px": 12
+  },
+  "inherit_global_sidebar": true,
+  "sidebar": null,
+  "idle_mode": {
+    "renderer": "braun_clock",
+    "after_seconds": 300
+  },
+  "theme": {
+    "background_mode": "desktop_wallpaper",
+    "background_color": "#111214",
+    "background_asset": "desktop_wallpaper.jpg",
+    "background_hash": null,
+    "overlay_opacity": 0.55,
+    "accent_color": "#FF5A1F",
+    "corner_shape": "squircle",
+    "font_style": "monospace"
+  },
+  "items": [
+    { "id": "p0_play_pause", "page": 0, "row": 0, "col": 0, "type": "button", "preset": "win_play_pause" },
+    { "id": "p0_audio_out", "page": 0, "row": 0, "col": 1, "type": "button", "preset": "win_audio_output" },
+    { "id": "p0_snip", "page": 0, "row": 0, "col": 2, "type": "button", "preset": "win_snip" },
+    { "id": "p0_settings", "page": 0, "row": 0, "col": 3, "type": "button", "preset": "win_settings" },
+    { "id": "p0_explorer", "page": 0, "row": 1, "col": 0, "type": "button", "preset": "win_explorer" },
+    { "id": "p0_task_view", "page": 0, "row": 1, "col": 1, "type": "button", "preset": "win_task_view" },
+    { "id": "p0_task_mgr", "page": 0, "row": 1, "col": 2, "type": "button", "preset": "win_task_manager" },
+    { "id": "p0_project", "page": 0, "row": 1, "col": 3, "type": "button", "preset": "win_display_project" }
+  ]
+}

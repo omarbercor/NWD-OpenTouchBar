@@ -1,0 +1,42 @@
+======================================================================
+  NWD: OpenTouchBar (No-Waste Devices) — Beta v0.0.01
+  Convierte tu tablet Android (4.4 KitKat+) en una TouchBar para PC
+======================================================================
+
+INSTALACION ULTRA SIMPLE (2 PASOS)
+----------------------------------
+1. EN WINDOWS:
+   Haz doble clic en:  NWD-OpenTouchBar.exe
+   - Aparecera el icono naranja de OpenTouchBar en la barra de iconos
+     de Windows (junto al reloj, en la bandeja del sistema).
+   - Se abrira automaticamente OpenTouchBar Studio en tu navegador
+     (http://127.0.0.1:9120).
+   - Desde clic derecho en el icono de la barra de Windows puedes:
+     * Abrir OpenTouchBar Studio
+     * Iniciar / Conectar Tablet USB
+     * Instalar APK en Tablet USB
+     * Activar "Iniciar con Windows"
+     * Salir
+
+2. EN TU TABLET ANDROID (4.4+):
+   - Conecta tu tablet por cable USB de datos con "Depuracion USB" activa
+     (Ajustes -> Acerca del dispositivo -> 7 toques en "Numero de
+     compilacion" -> Opciones de desarrollador -> Depuracion USB).
+   - Instala la app con un clic:
+     * En Studio ve a "Telemetry & Settings -> Tablets & Token" y pulsa
+       "Instalar APK" (o clic derecho en el icono de la bandeja ->
+       "Instalar APK en Tablet USB").
+     * Alternativa manual: copia android\NWD-OpenTouchBar-v0.0.01-beta.apk
+       a tu tablet e instalalo tocando el archivo.
+   - Despues, pulsa el boton "Iniciar Tablet" en Studio (o se abrira
+     automaticamente al conectar la tablet por USB).
+
+QUE PUEDES HACER EN OPENTOUCHBAR STUDIO
+--------------------------------------
+- Crear perfiles por aplicacion/juego (.exe) que cambian automaticamente.
+- Configurar atajos de teclado (Ctrl+0, Ctrl+Shift+C), macros, abrir
+  apps/carpetas/URLs, controlar audio y acciones nativas de Windows.
+- Añadir multiples paginas por perfil y deslizar en tu tablet.
+- Usar cualquier chat de IA gratis (Gemini / ChatGPT / Claude):
+  Pulsa "Import -> Download ai_profilebuilder.md" (o adjunta el archivo
+  docs\ai_profilebuilder.md) y pidele el perfil que quieras.

@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "id": "vscode",
+  "name": "VS Code",
+  "target_exe": "Code.exe",
+  "grid": { "rows": 2, "cols": 4, "gap_px": 12 },
+  "sidebar": {
+    "visible": true,
+    "items": [
+      {
+        "id": "btn_side_mute_mic",
+        "row": 0,
+        "col": 0,
+        "type": "button",
+        "label": "MUTE MIC",
+        "icon": { "name": "mic", "active_name": "mic_off", "show_label": false },
+        "action": { "kind": "audio", "target": "mic", "operation": "toggle_mute" }
+      },
+      {
+        "id": "btn_side_mute_audio",
+        "row": 1,
+        "col": 0,
+        "type": "button",
+        "label": "MUTE AUDIO",
+        "icon": { "name": "volume", "active_name": "volume_off", "show_label": false },
+        "action": { "kind": "audio", "target": "master", "operation": "toggle_mute" }
+      },
+      {
+        "id": "slider_side_vol",
+        "row": 2,
+        "col": 0,
+        "type": "slider",
+        "label": "VOL",
+        "control": "master_volume",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "id": "btn_side_lock",
+        "row": 3,
+        "col": 0,
+        "type": "button",
+        "label": "LOCK PC",
+        "icon": { "name": "lock", "show_label": false },
+        "action": { "kind": "system", "operation": "lock_workstation" }
+      }
+    ]
+  },
+  "idle_mode": { "renderer": "braun_clock", "after_seconds": 300 },
+  "theme": {
+    "background_mode": "desktop_wallpaper",
+    "background_color": "#111214",
+    "background_asset": null,
+    "background_hash": null,
+    "overlay_opacity": 0.55,
+    "accent_color": "#007ACC",
+    "corner_shape": "squircle",
+    "font_style": "monospace"
+  },
+  "items": [
+    {
+      "id": "btn_quick_open",
+      "row": 0,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "QUICK OPEN",
+      "icon": { "name": "search", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "P"] }
+    },
+    {
+      "id": "btn_commands",
+      "row": 0,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "COMMANDS",
+      "icon": { "name": "sliders", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "Shift", "P"] }
+    },
+    {
+      "id": "btn_terminal",
+      "row": 0,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "TERMINAL",
+      "icon": { "name": "terminal", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "Backtick"] }
+    },
+    {
+      "id": "btn_format",
+      "row": 0,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "FORMAT",
+      "icon": { "name": "sparkle", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Shift", "Alt", "F"] }
+    },
+    {
+      "id": "btn_comment",
+      "row": 1,
+      "col": 0,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "COMMENT",
+      "icon": { "name": "code", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "Slash"] }
+    },
+    {
+      "id": "btn_save_all",
+      "row": 1,
+      "col": 1,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "SAVE ALL",
+      "icon": { "name": "save", "show_label": true },
+      "action": { "kind": "shortcut", "keys": ["Ctrl", "S"] }
+    },
+    {
+      "id": "btn_mute_mic",
+      "row": 1,
+      "col": 2,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "MUTE MIC",
+      "icon": { "name": "mic", "active_name": "mic_off", "show_label": true },
+      "action": { "kind": "audio", "target": "mic", "operation": "toggle_mute" }
+    },
+    {
+      "id": "btn_play_pause",
+      "row": 1,
+      "col": 3,
+      "row_span": 1,
+      "col_span": 1,
+      "type": "button",
+      "label": "PLAY / PAUSE",
+      "icon": { "name": "play_pause", "show_label": true },
+      "action": { "kind": "media", "operation": "play_pause" }
+    }
+  ]
+}
